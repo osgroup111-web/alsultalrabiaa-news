@@ -1,5 +1,5 @@
 {
- "updated": 1797690455,
+ "updated": 1797705678,
  "sources": [
   "شفق نيوز",
   "السومرية",
@@ -7,154 +7,196 @@
  ],
  "items": [
   {
-   "source": "شفق نيوز",
-   "title": "بعد توقف الغاز الإيراني.. الكهرباء العراقية تكشف خططها لزيادة الإنتاج",
-   "link": "https://shafaq.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D9%80%D8%A7%D8%AF/%D8%A8%D8%B9%D8%AF-%D8%AA%D9%88%D9%82%D9%81-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84-%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%AE%D8%B7%D8%B7%D9%87%D8%A7-%D9%84%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84-%D9%86%D8%AA%D8%A7%D8%AC",
-   "ts": 1797689965
+   "source": "السومرية",
+   "title": "واشنطن تعلن بدء إجراءات ترحيل آلاف اللاجئين العرب",
+   "link": "https://www.alsumaria.tv/news/international/584230/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%b9%d9%84%d9%86-%d8%a8%d8%af%d8%a1-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%aa%d8%b1%d8%ad%d9%8a%d9%84-%d8%a2%d9%84%d8%a7%d9%81-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797705300
   },
   {
    "source": "شفق نيوز",
-   "title": "القامشلي.. ملتقى للسلم الأهلي يطالب بتسريع الاندماج وبسط سلطة الدولة (صور)",
-   "link": "https://shafaq.com/ar/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/%D8%A7%D9%84%D9%82%D8%A7%D9%85%D8%B4%D9%84%D9%8A-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D9%84%D9%84%D8%B3%D9%84%D9%85-%D8%A7%D9%84-%D9%87%D9%84%D9%8A-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%84%D8%A7%D9%86%D8%AF%D9%85%D8%A7%D8%AC-%D9%88%D8%A8%D8%B3%D8%B7-%D8%B3%D9%84%D8%B7%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%B5%D9%88%D8%B1",
-   "ts": 1797689893
+   "title": "ألمانيا.. محاولة ترحيل عائلة عراقية تثير أزمة بين الشرطة والكنيسة",
+   "link": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%AA%D8%B1%D8%AD%D9%8A%D9%84-%D8%B9%D8%A7-%D9%84%D8%A9-%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%B2%D9%85%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D9%88%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%A9",
+   "ts": 1797705249
   },
   {
    "source": "شفق نيوز",
-   "title": "كأس العراق.. الكهرباء يتجاوز الغراف بركلات الترجيح",
-   "link": "https://shafaq.com/ar/%D8%B1%D9%8A%D9%80%D8%A7%D8%B6%D8%A9/%D9%83-%D8%B3-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7-%D9%8A%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%81-%D8%A8%D8%B1%D9%83%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D8%AC%D9%8A%D8%AD",
-   "ts": 1797689374
-  },
-  {
-   "source": "شفق نيوز",
-   "title": "النفط والمنافذ والرواتب.. \"الجيل الجديد\" يسلم الزيدي مبادرة شاملة للحل بين بغداد وأربيل",
-   "link": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D8%B0-%D9%88%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%AA%D8%A8-%D8%A7%D9%84%D8%AC%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%B3%D9%84%D9%85-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D8%B4%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D9%84%D8%AD%D9%84-%D8%A8%D9%8A%D9%86-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88-%D8%B1%D8%A8%D9%8A%D9%84",
-   "ts": 1797688269
+   "title": "مجلس الوزراء يقرر تجهيز محافظات إقليم كوردستان بأربعة ملايين لتر من النفط الأبيض",
+   "link": "https://shafaq.com/ar/%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D9%80%D9%80%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D8%AA/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D9%82%D9%84%D9%8A%D9%85-%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8-%D8%B1%D8%A8%D8%B9%D8%A9-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%84%D8%AA%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D9%86%D9%81%D8%B7-%D8%A7%D9%84-%D8%A8%D9%8A%D8%B6",
+   "ts": 1797705040
   },
   {
    "source": "السومرية",
-   "title": "أميركا تدرس إسناد مهام المراقبة الجوية إلى الذكاء الاصطناعي وسط مخاوف على سلامة الطيران",
-   "link": "https://www.alsumaria.tv/news/international/584219/%d8%a3%d9%85%d9%8a%d8%b1%d9%83%d8%a7-%d8%aa%d8%af%d8%b1%d8%b3-%d8%a5%d8%b3%d9%86%d8%a7%d8%af-%d9%85%d9%87%d8%a7%d9%85-%d8%a7%d9%84%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d8%a7%d9%84%d8%ac%d9%88%d9%8a%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797688267
+   "title": "مجلس الوزراء يقرر تجهيز إقليم كردستان بأربعة ملايين لتر من النفط الأبيض",
+   "link": "https://www.alsumaria.tv/news/economy/584232/%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d9%82%d8%b1%d8%b1-%d8%aa%d8%ac%d9%87%d9%8a%d8%b2-%d8%a5%d9%82%d9%84%d9%8a%d9%85-%d9%83%d8%b1%d8%af%d8%b3%d8%aa%d8%a7%d9%86-%d8%a8%d8%a3%d8%b1%d8%a8%d8%b9%d8%a9-%d9%85%d9%84%d8%a7%d9%8a%d9%8a?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797705029
   },
   {
    "source": "شفق نيوز",
-   "title": "الدولار يواصل الصعود في بغداد وأربيل مع إغلاق الأسواق",
-   "link": "https://shafaq.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D9%80%D8%A7%D8%AF/%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%B5%D8%B9%D9%88%D8%AF-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88-%D8%B1%D8%A8%D9%8A%D9%84-%D9%85%D8%B9-%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84-%D8%B3%D9%88%D8%A7%D9%82",
-   "ts": 1797687747
+   "title": "تزامناً مع جلسة الحكومة.. الديمقراطي والاتحاد يوحدان موقفهما لرفض قيود موازنة 2027",
+   "link": "https://shafaq.com/ar/%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D9%80%D9%80%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D8%AA/%D8%AA%D8%B2%D8%A7%D9%85%D9%86%D8%A7-%D9%85%D8%B9-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%82%D8%B1%D8%A7%D8%B7%D9%8A-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D9%88%D8%AD%D8%AF%D8%A7%D9%86-%D9%85%D9%88%D9%82%D9%81%D9%87%D9%85%D8%A7-%D9%84%D8%B1%D9%81%D8%B6-%D9%82%D9%8A%D9%88%D8%AF-%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-2027",
+   "ts": 1797704638
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "الزيدي يترأس جلسة حكومية لاستكمال مناقشة موازنة 2027",
+   "link": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D8%AA%D8%B1-%D8%B3-%D8%AC%D9%84%D8%B3%D8%A9-%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D9%85%D9%86%D8%A7%D9%82%D8%B4%D8%A9-%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-2027",
+   "ts": 1797703248
+  },
+  {
+   "source": "السومرية",
+   "title": "بدء جلسة مجلس الوزراء المخصصة لاستكمال مناقشة مشروع قانون الموازنة",
+   "link": "https://www.alsumaria.tv/news/international/584229/%d8%a8%d8%af%d8%a1-%d8%ac%d9%84%d8%b3%d8%a9-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d8%ae%d8%b5%d8%b5%d8%a9-%d9%84%d8%a7%d8%b3%d8%aa%d9%83%d9%85%d8%a7%d9%84-%d9%85%d9%86%d8%a7%d9%82%d8%b4%d8%a9-%d9%85%d8%b4%d8%b1%d9%88?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797703212
   },
   {
    "source": "المدى",
-   "title": "عام من الأزمات الاقتصادية.. مرصد يدعو إلى محاسبة المسؤولين",
-   "link": "https://almadapaper.net/465708/",
-   "ts": 1797687112
+   "title": "من توثيق المعاناة إلى مواجهة الكراهية.. مبادرة شبابية لتعزيز الصحافة المسؤولة في الأنبار",
+   "link": "https://almadapaper.net/465730/",
+   "ts": 1797701457
   },
   {
    "source": "شفق نيوز",
-   "title": "بعد عرض \"شارع 150\" القياسي.. أربيل ترفع علم كوردستان على قلعتها الأثرية (صور)",
-   "link": "https://shafaq.com/ar/%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D9%80%D9%80%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D8%AA/%D8%A8%D8%B9%D8%AF-%D8%B9%D8%B1%D8%B6-%D8%B4%D8%A7%D8%B1%D8%B9-150-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%B3%D9%8A-%D8%B1%D8%A8%D9%8A%D9%84-%D8%AA%D8%B1%D9%81%D8%B9-%D8%B9%D9%84%D9%85-%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%B9%D9%84%D9%89-%D9%82%D9%84%D8%B9%D8%AA%D9%87%D8%A7-%D8%A7%D9%84-%D8%AB%D8%B1%D9%8A%D8%A9-%D8%B5%D9%88%D8%B1",
-   "ts": 1797686420
-  },
-  {
-   "source": "السومرية",
-   "title": "بعد عقود من الانتظار.. مطار القليعات اللبناني يحصل على اعتماد دولي ويمهد لاستقبال الرحلات التجارية",
-   "link": "https://www.alsumaria.tv/news/international/584218/%d8%a8%d8%b9%d8%af-%d8%b9%d9%82%d9%88%d8%af-%d9%85%d9%86-%d8%a7%d9%84%d8%a7%d9%86%d8%aa%d8%b8%d8%a7%d8%b1-%d9%85%d8%b7%d8%a7%d8%b1-%d8%a7%d9%84%d9%82%d9%84%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d9%84%d8%a8%d9%86%d8%a7%d9%86%d9%8a-%d9%8a%d8%ad%d8%b5%d9%84?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797685873
+   "title": "أنصار كتائب حزب الله يحتشدون جنوب العراق (صور وفيديو)",
+   "link": "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D9%86%D8%B5%D8%A7%D8%B1-%D9%83%D8%AA%D8%A7-%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D9%8A%D8%AD%D8%AA%D8%B4%D8%AF%D9%88%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9-%D9%81%D9%8A%D8%AF%D9%8A%D9%88",
+   "ts": 1797701167
   },
   {
    "source": "شفق نيوز",
-   "title": "البصرة.. استمرار إزالة الدور المتجاوزة في شارع بغداد (فيديو وصور)",
-   "link": "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%A9-%D9%81%D9%8A-%D8%B4%D8%A7%D8%B1%D8%B9-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%88%D8%B5%D9%88%D8%B1",
-   "ts": 1797685862
+   "title": "\"انتظر وانظر\".. تقرير: أوروبا حذرة بتعاملها مع تطورات العراق حالياً",
+   "link": "https://shafaq.com/ar/%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D8%AA/%D8%A7%D9%86%D8%AA%D8%B8%D8%B1-%D9%88%D8%A7%D9%86%D8%B8%D8%B1-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D8%AD%D8%B0%D8%B1%D8%A9-%D8%A8%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D9%87%D8%A7-%D9%85%D8%B9-%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%AD%D8%A7%D9%84%D9%8A%D8%A7",
+   "ts": 1797701010
+  },
+  {
+   "source": "السومرية",
+   "title": "المباشرة بتطهير مناطق جرف النصر تمهيداً لعودة الأهالي",
+   "link": "https://www.alsumaria.tv/news/security/584228/%d8%a7%d9%84%d9%85%d8%a8%d8%a7%d8%b4%d8%b1%d8%a9-%d8%a8%d8%aa%d8%b7%d9%87%d9%8a%d8%b1-%d9%85%d9%86%d8%a7%d8%b7%d9%82-%d8%ac%d8%b1%d9%81-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d8%aa%d9%85%d9%87%d9%8a%d8%af%d8%a7%d9%8b-%d9%84%d8%b9%d9%88%d8%af%d8%a9-%d8%a7%d9%84%d8%a3%d9%87?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797700908
   },
   {
    "source": "شفق نيوز",
-   "title": "سوريا.. انتحاري يفجّر نفسه قرب حاجز أمني في ريف درعا",
-   "link": "https://shafaq.com/ar/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%A7%D9%86%D8%AA%D8%AD%D8%A7%D8%B1%D9%8A-%D9%8A%D9%81%D8%AC-%D8%B1-%D9%86%D9%81%D8%B3%D9%87-%D9%82%D8%B1%D8%A8-%D8%AD%D8%A7%D8%AC%D8%B2-%D9%85%D9%86%D9%8A-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7",
-   "ts": 1797685781
+   "title": "هرمز.. إيران تعلن اشتعال النيران في 4 ناقلات نفط",
+   "link": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%87%D8%B1%D9%85%D8%B2-%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A7%D8%B4%D8%AA%D8%B9%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D9%8A%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-4-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%86%D9%81%D8%B7",
+   "ts": 1797700413
   },
   {
    "source": "السومرية",
-   "title": "وفاة طفل بحريق داخل منزل في الرمادي.. الدفاع المدني ينقذ عائلة محاصرة",
-   "link": "https://www.alsumaria.tv/news/localnews/584217/%d9%88%d9%81%d8%a7%d8%a9-%d8%b7%d9%81%d9%84-%d8%a8%d8%ad%d8%b1%d9%8a%d9%82-%d8%af%d8%a7%d8%ae%d9%84-%d9%85%d9%86%d8%b2%d9%84-%d9%81%d9%8a-%d8%a7%d9%84%d8%b1%d9%85%d8%a7%d8%af%d9%8a-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d8%af%d9%86?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797683560
+   "title": "روسيا تعلن التصدي لطائرات مسيرة أوكرانية",
+   "link": "https://www.alsumaria.tv/news/international/584227/%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d9%84%d8%aa%d8%b5%d8%af%d9%8a-%d9%84%d8%b7%d8%a7%d8%a6%d8%b1%d8%a7%d8%aa-%d9%85%d8%b3%d9%8a%d8%b1%d8%a9-%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a9?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797699892
+  },
+  {
+   "source": "المدى",
+   "title": "الإعلام الأمني ينفي وقوع انفجار في جرف الصخر",
+   "link": "https://almadapaper.net/465727/",
+   "ts": 1797699687
   },
   {
    "source": "شفق نيوز",
-   "title": "سوريا ونيبال تدعوان إلى تحقيق دولي في الهجوم الإسرائيلي على قوات \"الأندوف\"",
-   "link": "https://shafaq.com/ar/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%88%D9%86%D9%8A%D8%A8%D8%A7%D9%84-%D8%AA%D8%AF%D8%B9%D9%88%D8%A7%D9%86-%D9%84%D9%89-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%AF%D9%88%D9%84%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84-%D8%B3%D8%B1%D8%A7-%D9%8A%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84-%D9%86%D8%AF%D9%88%D9%81",
-   "ts": 1797683529
+   "title": "من سور الصين إلى كوردستان.. مساعٍ لشراكة أوسع (صور)",
+   "link": "https://shafaq.com/ar/%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D9%80%D9%80%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D8%AA/%D9%85%D9%86-%D8%B3%D9%88%D8%B1-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D9%84%D9%89-%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B3%D8%A7%D8%B9-%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D9%88%D8%B3%D8%B9-%D8%B5%D9%88%D8%B1",
+   "ts": 1797698818
   },
   {
    "source": "السومرية",
-   "title": "مشاجرة تنتهي بمقتل شخصين في البصرة.. والشرطة تعتقل المتهم وتضبط أداة الجريمة",
-   "link": "https://www.alsumaria.tv/news/security/584216/%d9%85%d8%b4%d8%a7%d8%ac%d8%b1%d8%a9-%d8%aa%d9%86%d8%aa%d9%87%d9%8a-%d8%a8%d9%85%d9%82%d8%aa%d9%84-%d8%b4%d8%ae%d8%b5%d9%8a%d9%86-%d9%81%d9%8a-%d8%a7%d9%84%d8%a8%d8%b5%d8%b1%d8%a9-%d9%88%d8%a7%d9%84%d8%b4%d8%b1%d8%b7%d8%a9-%d8%aa%d8%b9%d8%aa%d9%82%d9%84?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797683369
-  },
-  {
-   "source": "السومرية",
-   "title": "السفير العراقي في طهران: العراقيون أقدر على إدارة شؤون بلدهم وحل خلافاتهم بإرادتهم الوطنية",
-   "link": "https://www.alsumaria.tv/news/politics/584215/%d8%a7%d9%84%d8%b3%d9%81%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a-%d9%81%d9%8a-%d8%b7%d9%87%d8%b1%d8%a7%d9%86-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d9%88%d9%86-%d8%a3%d9%82%d8%af%d8%b1-%d8%b9%d9%84%d9%89-%d8%a5%d8%af%d8%a7%d8%b1%d8%a9?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797682988
+   "title": "التعيينات تترقب الموازنة.. مجلس الخدمة يكشف مصير الوجبة الثالثة من المشمولين",
+   "link": "https://www.alsumaria.tv/news/localnews/584226/%d8%a7%d9%84%d8%aa%d8%b9%d9%8a%d9%8a%d9%86%d8%a7%d8%aa-%d8%aa%d8%aa%d8%b1%d9%82%d8%a8-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%86%d8%a9-%d9%85%d8%ac%d9%84%d8%b3-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a9-%d9%8a%d9%83%d8%b4%d9%81-%d9%85%d8%b5%d9%8a%d8%b1-%d8%a7?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797698561
   },
   {
    "source": "شفق نيوز",
-   "title": "مصرع طفل وغرق شاب وضبط أسلحة وأدوات صيد مخالفة في 5 محافظات",
-   "link": "https://shafaq.com/ar/%D8%A3%D9%85%D9%80%D9%86/%D9%85%D8%B5%D8%B1%D8%B9-%D8%B7%D9%81%D9%84-%D9%88%D8%BA%D8%B1%D9%82-%D8%B4%D8%A7%D8%A8-%D9%88%D8%B6%D8%A8%D8%B7-%D8%B3%D9%84%D8%AD%D8%A9-%D9%88-%D8%AF%D9%88%D8%A7%D8%AA-%D8%B5%D9%8A%D8%AF-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A9-%D9%81%D9%8A-5-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA",
-   "ts": 1797682812
-  },
-  {
-   "source": "السومرية",
-   "title": "الاطاحة بستة متهمين وضبط أسلحة وأعتدة متنوعة في أربع محافظات",
-   "link": "https://www.alsumaria.tv/news/security/584214/%d8%a7%d9%84%d8%a7%d8%b7%d8%a7%d8%ad%d8%a9-%d8%a8%d8%b3%d8%aa%d8%a9-%d9%85%d8%aa%d9%87%d9%85%d9%8a%d9%86-%d9%88%d8%b6%d8%a8%d8%b7-%d8%a3%d8%b3%d9%84%d8%ad%d8%a9-%d9%88%d8%a3%d8%b9%d8%aa%d8%af%d8%a9-%d9%85%d8%aa%d9%86%d9%88%d8%b9%d8%a9-%d9%81%d9%8a-%d8%a3%d8%b1?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797682638
+   "title": "واشنطن تحصّن منزلي روبيو وبيسنت تحسباً لهجمات بطائرات مسيّرة",
+   "link": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AD%D8%B5-%D9%86-%D9%85%D9%86%D8%B2%D9%84%D9%8A-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D9%88%D8%A8%D9%8A%D8%B3%D9%86%D8%AA-%D8%AA%D8%AD%D8%B3%D8%A8%D8%A7-%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A8%D8%B7%D8%A7-%D8%B1%D8%A7%D8%AA-%D9%85%D8%B3%D9%8A-%D8%B1%D8%A9",
+   "ts": 1797698396
   },
   {
    "source": "شفق نيوز",
-   "title": "\"لن نغادر ولو هُدمت فوق رؤوسنا\".. وقفتان في الموصل رفضاً للإزالة وللمطالبة بتمليك 200 دار",
-   "link": "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D9%84%D9%86-%D9%86%D8%BA%D8%A7%D8%AF%D8%B1-%D9%88%D9%84%D9%88-%D9%87-%D8%AF%D9%85%D8%AA-%D9%81%D9%88%D9%82-%D8%B1-%D9%88%D8%B3%D9%86%D8%A7-%D9%88%D9%82%D9%81%D8%AA%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%84-%D8%B1%D9%81%D8%B6%D8%A7-%D9%84%D9%84-%D8%B2%D8%A7%D9%84%D8%A9-%D9%88%D9%84%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A8%D8%AA%D9%85%D9%84%D9%8A%D9%83-200-%D8%AF%D8%A7%D8%B1",
-   "ts": 1797682572
+   "title": "سوريا.. حظر الدولار يرفع الليرة وخبراء يحذرون من التقلبات",
+   "link": "https://shafaq.com/ar/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7/%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D9%84%D9%8A%D8%B1%D8%A9-%D9%88%D8%AE%D8%A8%D8%B1%D8%A7-%D9%8A%D8%AD%D8%B0%D8%B1%D9%88%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA",
+   "ts": 1797698189
   },
   {
-   "source": "السومرية",
-   "title": "مقترح لرفع منحة عودة النازحين إلى خمسة ملايين دينار",
-   "link": "https://www.alsumaria.tv/news/localnews/584213/%d9%85%d9%82%d8%aa%d8%b1%d8%ad-%d9%84%d8%b1%d9%81%d8%b9-%d9%85%d9%86%d8%ad%d8%a9-%d8%b9%d9%88%d8%af%d8%a9-%d8%a7%d9%84%d9%86%d8%a7%d8%b2%d8%ad%d9%8a%d9%86-%d8%a5%d9%84%d9%89-%d8%ae%d9%85%d8%b3%d8%a9-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d9%86-%d8%af%d9%8a%d9%86%d8%a7?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797682162
-  },
-  {
-   "source": "السومرية",
-   "title": "الهجرة: لا استثناء لاي منطقة في جرف النصر من اعادة النازحين",
-   "link": "https://www.alsumaria.tv/news/localnews/584212/%d8%a7%d9%84%d9%87%d8%ac%d8%b1%d8%a9-%d9%84%d8%a7-%d8%a7%d8%b3%d8%aa%d8%ab%d9%86%d8%a7%d8%a1-%d9%84%d8%a7%d9%8a-%d9%85%d9%86%d8%b7%d9%82%d8%a9-%d9%81%d9%8a-%d8%ac%d8%b1%d9%81-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d9%85%d9%86-%d8%a7%d8%b9%d8%a7%d8%af%d8%a9?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797681629
+   "source": "المدى",
+   "title": "الكرمة يتجاوز الناصرية برباعية نظيفة ويتأهل إلى ثمن نهائي كأس العراق",
+   "link": "https://almadapaper.net/465724/",
+   "ts": 1797697856
   },
   {
    "source": "شفق نيوز",
-   "title": "السفير العراقي يرد ضمناً على فتوى آراكي ويتمسك بشرعية الحكومة ومرجعية النجف",
-   "link": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%8A%D8%B1%D8%AF-%D8%B6%D9%85%D9%86%D8%A7-%D8%B9%D9%84%D9%89-%D9%81%D8%AA%D9%88%D9%89-%D8%B1%D8%A7%D9%83%D9%8A-%D9%88%D9%8A%D8%AA%D9%85%D8%B3%D9%83-%D8%A8%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D9%85%D8%B1%D8%AC%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%86%D8%AC%D9%81",
-   "ts": 1797681554
+   "title": "كأس العراق.. الكرمة يقسو على الناصرية برباعية نظيفة ويبلغ دور الـ16",
+   "link": "https://shafaq.com/ar/%D8%B1%D9%8A%D9%80%D8%A7%D8%B6%D8%A9/%D9%83-%D8%B3-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D9%83%D8%B1%D9%85%D8%A9-%D9%8A%D9%82%D8%B3%D9%88-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A8%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D9%86%D8%B8%D9%8A%D9%81%D8%A9-%D9%88%D9%8A%D8%A8%D9%84%D8%BA-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D9%8016",
+   "ts": 1797696634
+  },
+  {
+   "source": "المدى",
+   "title": "«غوغل» تستعد لإطلاق أندرويد 18.. تحسينات في الأداء والخصوصية وإدارة الذاكرة",
+   "link": "https://almadapaper.net/465721/",
+   "ts": 1797696605
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "منظمة حقوقية: إيران تصادق على إعدام 4 معتقلين على خلفية الاحتجاجات",
+   "link": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%AD%D9%82%D9%88%D9%82%D9%8A%D8%A9-%D9%8A%D8%B1%D8%A7%D9%86-%D8%AA%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%D9%89-%D8%B9%D8%AF%D8%A7%D9%85-4-%D9%85%D8%B9%D8%AA%D9%82%D9%84%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%AE%D9%84%D9%81%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA",
+   "ts": 1797695952
   },
   {
    "source": "السومرية",
-   "title": "نقرة واحدة قد تكشف بياناتك.. 4 وسائل لحمايتك",
-   "link": "https://www.alsumaria.tv/news/miscellaneous/584211/%d9%86%d9%82%d8%b1%d8%a9-%d9%88%d8%a7%d8%ad%d8%af%d8%a9-%d9%82%d8%af-%d8%aa%d9%83%d8%b4%d9%81-%d8%a8%d9%8a%d8%a7%d9%86%d8%a7%d8%aa%d9%83-4-%d9%88%d8%b3%d8%a7%d8%a6%d9%84-%d9%84%d8%ad%d9%85%d8%a7%d9%8a%d8%aa%d9%83?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797679785
+   "title": "مصدر للسومرية: إيران تسلّم مدير مخدرات النجف وعدداً من الضباط والمنتسبين إلى العراق",
+   "link": "https://www.alsumaria.tv/news/security/584225/%d9%85%d8%b5%d8%af%d8%b1-%d9%84%d9%84%d8%b3%d9%88%d9%85%d8%b1%d9%8a%d8%a9-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%aa%d8%b3%d9%84%d9%91%d9%85-%d9%85%d8%af%d9%8a%d8%b1-%d9%85%d8%ae%d8%af%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d9%86%d8%ac%d9%81-%d9%88%d8%b9%d8%af%d8%af%d8%a7?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797695908
   },
   {
    "source": "السومرية",
-   "title": "الزيدي يستقبل الطفلة مريم ويتكفل بعلاجها خارج العراق",
-   "link": "https://www.alsumaria.tv/news/politics/584210/%d8%a7%d9%84%d8%b2%d9%8a%d8%af%d9%8a-%d9%8a%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%b7%d9%81%d9%84%d8%a9-%d9%85%d8%b1%d9%8a%d9%85-%d9%88%d9%8a%d8%aa%d9%83%d9%81%d9%84-%d8%a8%d8%b9%d9%84%d8%a7%d8%ac%d9%87%d8%a7-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d9%84%d8%b9%d8%b1?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797679028
+   "title": "روسيا تعلن استهداف منشآت طاقة ونقل وسفينة شحن تحمل إمدادات عسكرية لأوكرانيا",
+   "link": "https://www.alsumaria.tv/news/international/584224/%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d9%85%d9%86%d8%b4%d8%a2%d8%aa-%d8%b7%d8%a7%d9%82%d8%a9-%d9%88%d9%86%d9%82%d9%84-%d9%88%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%b4%d8%ad%d9%86-%d8%aa%d8%ad%d9%85%d9%84?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797695730
+  },
+  {
+   "source": "المدى",
+   "title": "القضاء يكشف عن توقيف نواب ومسؤولين بقضايا فساد واسترداد مبالغ مالية كبيرة!",
+   "link": "https://almadapaper.net/465719/",
+   "ts": 1797695370
   },
   {
    "source": "السومرية",
-   "title": "مشروع مجاري الديوانية الكبير يقترب من الاكتمال بنسبة إنجاز 92%",
-   "link": "https://www.alsumaria.tv/news/localnews/584209/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%85%d8%ac%d8%a7%d8%b1%d9%8a-%d8%a7%d9%84%d8%af%d9%8a%d9%88%d8%a7%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d9%83%d8%a8%d9%8a%d8%b1-%d9%8a%d9%82%d8%aa%d8%b1%d8%a8-%d9%85%d9%86-%d8%a7%d9%84%d8%a7%d9%83%d8%aa%d9%85%d8%a7%d9%84-%d8%a8%d9%86%d8%b3?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797678784
+   "title": "النزاهة تجري تغييرات هيكلية في 4 من دوائرها",
+   "link": "https://www.alsumaria.tv/news/localnews/584223/%d8%a7%d9%84%d9%86%d8%b2%d8%a7%d9%87%d8%a9-%d8%aa%d8%ac%d8%b1%d9%8a-%d8%aa%d8%ba%d9%8a%d9%8a%d8%b1%d8%a7%d8%aa-%d9%87%d9%8a%d9%83%d9%84%d9%8a%d8%a9-%d9%81%d9%8a-4-%d9%85%d9%86-%d8%af%d9%88%d8%a7%d8%a6%d8%b1%d9%87%d8%a7?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797693878
   },
   {
    "source": "السومرية",
-   "title": "مارادونا.. حكم مرتقب بقضية هزت الأرجنتين",
-   "link": "https://www.alsumaria.tv/Entertainment-News/584208/sports/%d9%85%d8%a7%d8%b1%d8%a7%d8%af%d9%88%d9%86%d8%a7-%d8%ad%d9%83%d9%85-%d9%85%d8%b1%d8%aa%d9%82%d8%a8-%d8%a8%d9%82%d8%b6%d9%8a%d8%a9-%d9%87%d8%b2%d8%aa-%d8%a7%d9%84%d8%a3%d8%b1%d8%ac%d9%86%d8%aa%d9%8a%d9%86?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1797678579
+   "title": "المرور تستعين بـ\"الدرون\" لملاحقة الاختناقات المرورية في بغداد وتشخيص \"النقاط السوداء\"",
+   "link": "https://www.alsumaria.tv/news/localnews/584222/%d8%a7%d9%84%d9%85%d8%b1%d9%88%d8%b1-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d9%86-%d8%a8%d9%80quot%d8%a7%d9%84%d8%af%d8%b1%d9%88%d9%86quot-%d9%84%d9%85%d9%84%d8%a7%d8%ad%d9%82%d8%a9-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d9%86%d8%a7?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797693703
+  },
+  {
+   "source": "المدى",
+   "title": "إحباط تهريب 192 ألف حبة مخدرة عبر بالون هوائي غربي الأنبار",
+   "link": "https://almadapaper.net/465716/",
+   "ts": 1797691862
+  },
+  {
+   "source": "السومرية",
+   "title": "بايرن ميونيخ يتصدر سباق ضم تريسولدي.. وكلوب بروج يرفض رحيله في كانون الثاني",
+   "link": "https://www.alsumaria.tv/Entertainment-News/584221/sports/%d8%a8%d8%a7%d9%8a%d8%b1%d9%86-%d9%85%d9%8a%d9%88%d9%86%d9%8a%d8%ae-%d9%8a%d8%aa%d8%b5%d8%af%d8%b1-%d8%b3%d8%a8%d8%a7%d9%82-%d8%b6%d9%85-%d8%aa%d8%b1%d9%8a%d8%b3%d9%88%d9%84%d8%af%d9%8a-%d9%88%d9%83%d9%84%d9%88%d8%a8-%d8%a8%d8%b1%d9%88%d8%ac-%d9%8a?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797691855
+  },
+  {
+   "source": "السومرية",
+   "title": "هزة ارضية بقوة 3 درجات تضرب دهوك",
+   "link": "https://www.alsumaria.tv/news/localnews/584220/%d9%87%d8%b2%d8%a9-%d8%a7%d8%b1%d8%b6%d9%8a%d8%a9-%d8%a8%d9%82%d9%88%d8%a9-3-%d8%af%d8%b1%d8%ac%d8%a7%d8%aa-%d8%aa%d8%b6%d8%b1%d8%a8-%d8%af%d9%87%d9%88%d9%83?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1797691235
+  },
+  {
+   "source": "المدى",
+   "title": "هرمز تحت وطأة التصعيد.. انفجار ناقلتين وقفزة قياسية في تكاليف التأمين",
+   "link": "https://almadapaper.net/465714/",
+   "ts": 1797690205
+  },
+  {
+   "source": "المدى",
+   "title": "الحوثيون يعلنون استهداف ثلاث محطات للكهرباء في السعودية",
+   "link": "https://almadapaper.net/465711/",
+   "ts": 1797688816
   },
   {
    "source": "المدى",
@@ -167,48 +209,6 @@
    "title": "الدولار يسجل 168750 ديناراً للبيع و167750 ديناراً للشراء",
    "link": "https://almadapaper.net/465701/",
    "ts": 1797671546
-  },
-  {
-   "source": "المدى",
-   "title": "عام 2026 يكشف استمرار اعتماد العراق على النفط وضعف الإيرادات غير النفطية",
-   "link": "https://almadapaper.net/465699/",
-   "ts": 1797667648
-  },
-  {
-   "source": "المدى",
-   "title": "عودة أولية لنازحي عكاشات والقرى المحيطة في الأنبار.. 2277 عائلة مشمولة بالملف",
-   "link": "https://almadapaper.net/465696/",
-   "ts": 1797665578
-  },
-  {
-   "source": "المدى",
-   "title": "الأنواء الجوية تتوقع تشكل الضباب وانخفاضاً طفيفاً في درجات الحرارة بالعراق",
-   "link": "https://almadapaper.net/465693/",
-   "ts": 1797663439
-  },
-  {
-   "source": "المدى",
-   "title": "ثمانية أندية تحجز مقاعدها في دور الـ16 من بطولة كأس العراق",
-   "link": "https://almadapaper.net/465690/",
-   "ts": 1797660771
-  },
-  {
-   "source": "المدى",
-   "title": "كتائب حزب الله تنتقد عمليات مصادرة الأسلحة وتعدّها خرقاً لاتفاق السيادة",
-   "link": "https://almadapaper.net/465686/",
-   "ts": 1797622754
-  },
-  {
-   "source": "المدى",
-   "title": "دعوى قضائية ضد إيلون ماسك وشركته تتهم روبوت \"غروك\" بالتسبب في انتحار شاب أميركي",
-   "link": "https://almadapaper.net/465680/",
-   "ts": 1797618738
-  },
-  {
-   "source": "المدى",
-   "title": "النفط مقابل الاستقرار.. قراءة في رؤية باراك لمستقبل العراق",
-   "link": "https://almadapaper.net/465678/",
-   "ts": 1797613881
   }
  ]
 }
