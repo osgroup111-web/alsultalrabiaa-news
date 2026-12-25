@@ -1,22 +1,69 @@
 {
- "updated": 1798158721,
+ "updated": 1798181958,
  "sources": [
   "شفق نيوز",
-  "السومرية",
   "المدى"
  ],
  "items": [
   {
    "source": "شفق نيوز",
+   "title": "اليوم.. مواجهتان في الجولة الرابعة من دوري السيدات",
+   "link": "https://shafaq.com/ar/%D8%B1%D9%8A%D9%80%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%AA%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9-%D9%85%D9%86-%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA",
+   "ts": 1798180620
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "الأمطار تعود إلى العراق بدءاً من الاثنين المقبل",
+   "link": "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D8%A7%D9%84-%D9%85%D8%B7%D8%A7%D8%B1-%D8%AA%D8%B9%D9%88%D8%AF-%D9%84%D9%89-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D8%AF-%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84",
+   "ts": 1798180577
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "الزيدي يكشف عن تهديدات بالاغتيال: لن تثنيني عن المواصلة",
+   "link": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D9%84%D9%86-%D8%AA%D8%AB%D9%86%D9%8A%D9%86%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A9",
+   "ts": 1798180117
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "ما علاقة استخدام الهاتف قبل النوم بالقلق والاكتئاب؟",
+   "link": "https://shafaq.com/ar/%D9%85%D9%86%D9%88%D8%B9%D9%80%D8%A7%D8%AA/%D9%85%D8%A7-%D8%B9%D9%84%D8%A7%D9%82%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D9%87%D8%A7%D8%AA%D9%81-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D9%86%D9%88%D9%85-%D8%A8%D8%A7%D9%84%D9%82%D9%84%D9%82-%D9%88%D8%A7%D9%84%D8%A7%D9%83%D8%AA-%D8%A7%D8%A8",
+   "ts": 1798177561
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "بينها قمتان.. 4 مواجهات في منافسات الجولة 18 من دوري نجوم العراق",
+   "link": "https://shafaq.com/ar/%D8%B1%D9%8A%D9%80%D8%A7%D8%B6%D8%A9/%D8%A8%D9%8A%D9%86%D9%87%D8%A7-%D9%82%D9%85%D8%AA%D8%A7%D9%86-4-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-18-%D9%85%D9%86-%D8%AF%D9%88%D8%B1%D9%8A-%D9%86%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+   "ts": 1798176717
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "مخاوف الحرب التجارية تضغط على اليوان الصيني أمام الدولار",
+   "link": "https://shafaq.com/ar/%D8%A7%D9%82%D8%AA%D8%B5%D9%80%D8%A7%D8%AF/%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B6%D8%BA%D8%B7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%B5%D9%8A%D9%86%D9%8A-%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1",
+   "ts": 1798175994
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "الأمم المتحدة ترسم صورة قاتمة لمستقبل شرق أفريقيا وجنوبها: 60 مليوناً بحاجة للمساعدات",
+   "link": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84-%D9%85%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AA%D8%B1%D8%B3%D9%85-%D8%B5%D9%88%D8%B1%D8%A9-%D9%82%D8%A7%D8%AA%D9%85%D8%A9-%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B4%D8%B1%D9%82-%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%88%D8%AC%D9%86%D9%88%D8%A8%D9%87%D8%A7-60-%D9%85%D9%84%D9%8A%D9%88%D9%86%D8%A7-%D8%A8%D8%AD%D8%A7%D8%AC%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A7%D8%AA",
+   "ts": 1798175725
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "\"رويترز\": تركيا تستعد لنقل منظومات إس-400 إلى إندونيسيا",
+   "link": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%B1%D9%88%D9%8A%D8%AA%D8%B1%D8%B2-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D9%86%D9%82%D9%84-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A7%D8%AA-%D8%B3-400-%D9%84%D9%89-%D9%86%D8%AF%D9%88%D9%86%D9%8A%D8%B3%D9%8A%D8%A7",
+   "ts": 1798174196
+  },
+  {
+   "source": "شفق نيوز",
+   "title": "لماذا ينسى الشباب بسرعة؟",
+   "link": "https://shafaq.com/ar/%D9%85%D9%86%D9%88%D8%B9%D9%80%D8%A7%D8%AA/%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D9%86%D8%B3%D9%89-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A8%D8%B3%D8%B1%D8%B9%D8%A9",
+   "ts": 1798173893
+  },
+  {
+   "source": "شفق نيوز",
    "title": "باراك عن جرف الصخر: البعض يسعى لافتعال أحداث للوقيعة بين العراق وشركائه",
    "link": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A8%D8%A7%D8%B1%D8%A7%D9%83-%D8%B9%D9%86-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D8%A7%D9%84%D8%A8%D8%B9%D8%B6-%D9%8A%D8%B3%D8%B9%D9%89-%D9%84%D8%A7%D9%81%D8%AA%D8%B9%D8%A7%D9%84-%D8%AD%D8%AF%D8%A7%D8%AB-%D9%84%D9%84%D9%88%D9%82%D9%8A%D8%B9%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%B4%D8%B1%D9%83%D8%A7-%D9%87",
    "ts": 1798150997
-  },
-  {
-   "source": "السومرية",
-   "title": "باراك: مصير العراق يقرره العراقيون ودور أمريكا الوقوف إلى جانبهم",
-   "link": "https://www.alsumaria.tv/news/politics/584674/%d8%a8%d8%a7%d8%b1%d8%a7%d9%83-%d9%85%d8%b5%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%8a%d9%82%d8%b1%d8%b1%d9%87-%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82%d9%8a%d9%88%d9%86-%d9%88%d8%af%d9%88%d8%b1-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d8%a7%d9%84%d9%88?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798150107
   },
   {
    "source": "شفق نيوز",
@@ -25,52 +72,10 @@
    "ts": 1798147877
   },
   {
-   "source": "السومرية",
-   "title": "الإعلام الأمني: لم يثبت تعرض منطقة جرف النصر لأي قصف جوي أو استهداف عجلتين",
-   "link": "https://www.alsumaria.tv/news/localnews/584673/%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d9%85%d9%86%d9%8a-%d9%84%d9%85-%d9%8a%d8%ab%d8%a8%d8%aa-%d8%aa%d8%b9%d8%b1%d8%b6-%d9%85%d9%86%d8%b7%d9%82%d8%a9-%d8%ac%d8%b1%d9%81-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d9%84%d8%a3%d9%8a-%d9%82?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798147740
-  },
-  {
-   "source": "السومرية",
-   "title": "الزيدي: لن نسمح بجهات تفرض سطوتها أو تعمل لحساب الخارج",
-   "link": "https://www.alsumaria.tv/news/alsumariaspecial/584671/%d8%a7%d9%84%d8%b2%d9%8a%d8%af%d9%8a-%d9%84%d9%86-%d9%86%d8%b3%d9%85%d8%ad-%d8%a8%d8%ac%d9%87%d8%a7%d8%aa-%d8%aa%d9%81%d8%b1%d8%b6-%d8%b3%d8%b7%d9%88%d8%aa%d9%87%d8%a7-%d8%a3%d9%88-%d8%aa%d8%b9%d9%85%d9%84-%d9%84%d8%ad%d8%b3%d8%a7%d8%a8-%d8%a7%d9%84?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798146451
-  },
-  {
-   "source": "السومرية",
-   "title": "الزيدي: السبت المقبل التصويت على موازنة 2027",
-   "link": "https://www.alsumaria.tv/news/alsumariaspecial/584672/%d8%a7%d9%84%d8%b2%d9%8a%d8%af%d9%8a-%d8%a7%d9%84%d8%b3%d8%a8%d8%aa-%d8%a7%d9%84%d9%85%d9%82%d8%a8%d9%84-%d8%a7%d9%84%d8%aa%d8%b5%d9%88%d9%8a%d8%aa-%d8%b9%d9%84%d9%89-%d9%85%d9%88%d8%a7%d8%b2%d9%86%d8%a9-2027?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798146440
-  },
-  {
-   "source": "السومرية",
-   "title": "الاعلان عن نتائج عملية \"قبضة العدالة\" في ميسان",
-   "link": "https://www.alsumaria.tv/news/security/584670/%d8%a7%d9%84%d8%a7%d8%b9%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d9%86%d8%aa%d8%a7%d8%a6%d8%ac-%d8%b9%d9%85%d9%84%d9%8a%d8%a9-quot%d9%82%d8%a8%d8%b6%d8%a9-%d8%a7%d9%84%d8%b9%d8%af%d8%a7%d9%84%d8%a9quot-%d9%81%d9%8a?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798146289
-  },
-  {
    "source": "شفق نيوز",
    "title": "إقليم كوردستان يحيي قداس الميلاد وسط أجواء روحانية ورسائل للتعايش والسلام (صور)",
    "link": "https://shafaq.com/ar/%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D9%80%D9%80%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D8%AA/%D9%82%D9%84%D9%8A%D9%85-%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D9%8A%D8%AD%D9%8A%D9%8A-%D9%82%D8%AF%D8%A7%D8%B3-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%88%D8%B3%D8%B7-%D8%AC%D9%88%D8%A7-%D8%B1%D9%88%D8%AD%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%B1%D8%B3%D8%A7-%D9%84-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%8A%D8%B4-%D9%88%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%B5%D9%88%D8%B1",
    "ts": 1798146197
-  },
-  {
-   "source": "السومرية",
-   "title": "الكشف عن الاعراض المرتبطة بامراض الكلى.. كيف تحافظ على صحتها",
-   "link": "https://www.alsumaria.tv/news/miscellaneous/584669/%d8%a7%d9%84%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%a7%d9%84%d8%a7%d8%b9%d8%b1%d8%a7%d8%b6-%d8%a7%d9%84%d9%85%d8%b1%d8%aa%d8%a8%d8%b7%d8%a9-%d8%a8%d8%a7%d9%85%d8%b1%d8%a7%d8%b6-%d8%a7%d9%84%d9%83%d9%84%d9%89-%d9%83%d9%8a%d9%81-%d8%aa%d8%ad%d8%a7%d9%81%d8%b8?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798145308
-  },
-  {
-   "source": "شفق نيوز",
-   "title": "وزير الخزانة الأميركي ينفي إصابة ناقلات بألغام في هرمز: الحرس الثوري يكذب",
-   "link": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%B2%D8%A7%D9%86%D8%A9-%D8%A7%D9%84-%D9%85%D9%8A%D8%B1%D9%83%D9%8A-%D9%8A%D9%86%D9%81%D9%8A-%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D8%A8-%D9%84%D8%BA%D8%A7%D9%85-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D9%8A%D9%83%D8%B0%D8%A8",
-   "ts": 1798145006
-  },
-  {
-   "source": "شفق نيوز",
-   "title": "الحكومة العراقية: 700 مليون دولار خسائر استهداف الناقلات ووفد يزور إيران خلال يومين",
-   "link": "https://shafaq.com/ar/%D8%B3%DB%8C%D8%A7%D8%B3%D8%A9/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-700-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%AE%D8%B3%D8%A7-%D8%B1-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%88%D9%88%D9%81%D8%AF-%D9%8A%D8%B2%D9%88%D8%B1-%D9%8A%D8%B1%D8%A7%D9%86-%D8%AE%D9%84%D8%A7%D9%84-%D9%8A%D9%88%D9%85%D9%8A%D9%86",
-   "ts": 1798143053
   },
   {
    "source": "المدى",
@@ -79,94 +84,16 @@
    "ts": 1798141635
   },
   {
-   "source": "شفق نيوز",
-   "title": "الحشد الشعبي يتوج بكأس المثابرة للتنس على حساب الجيش",
-   "link": "https://shafaq.com/ar/%D8%B1%D9%8A%D9%80%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D9%8A%D8%AA%D9%88%D8%AC-%D8%A8%D9%83-%D8%B3-%D8%A7%D9%84%D9%85%D8%AB%D8%A7%D8%A8%D8%B1%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D8%B3-%D8%B9%D9%84%D9%89-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4",
-   "ts": 1798141252
-  },
-  {
-   "source": "السومرية",
-   "title": "الإقليم يعطل الدوام لمدة أسبوع بمناسبة رأس السنة الميلادية",
-   "link": "https://www.alsumaria.tv/news/localnews/584668/%d8%a7%d9%84%d8%a5%d9%82%d9%84%d9%8a%d9%85-%d9%8a%d8%b9%d8%b7%d9%84-%d8%a7%d9%84%d8%af%d9%88%d8%a7%d9%85-%d9%84%d9%85%d8%af%d8%a9-%d8%a3%d8%b3%d8%a8%d9%88%d8%b9-%d8%a8%d9%85%d9%86%d8%a7%d8%b3%d8%a8%d8%a9-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d8%a7?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798141003
-  },
-  {
-   "source": "شفق نيوز",
-   "title": "إيلام.. تقليد \"شِلي مِلي\" يجسد التضامن في ليلة يلدا",
-   "link": "https://shafaq.com/ar/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D9%81%D9%8A%D9%84%D9%8A/%D9%8A%D9%84%D8%A7%D9%85-%D8%AA%D9%82%D9%84%D9%8A%D8%AF-%D8%B4-%D9%84%D9%8A-%D9%85-%D9%84%D9%8A-%D9%8A%D8%AC%D8%B3%D8%AF-%D8%A7%D9%84%D8%AA%D8%B6%D8%A7%D9%85%D9%86-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9-%D9%8A%D9%84%D8%AF%D8%A7",
-   "ts": 1798140813
-  },
-  {
-   "source": "شفق نيوز",
-   "title": "حصيلة نهائية لضربة جرف الصخر 3 قتلى و5 جرحى من الحشد",
-   "link": "https://shafaq.com/ar/%D8%A3%D9%85%D9%80%D9%86/%D8%A8%D9%8A%D8%A7%D9%86-%D8%B1%D8%B3%D9%85%D9%8A-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%A8%D8%B9%D8%AC%D9%84%D8%AA%D9%8A%D9%86-%D8%A8%D9%8A%D9%83-%D8%A8-%D9%87%D8%A7%D9%8A%D9%84%D9%88%D9%83%D8%B3-%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%84%D8%AD%D8%B4%D8%AF-%D9%81%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1",
-   "ts": 1798140648
-  },
-  {
-   "source": "شفق نيوز",
-   "title": "\"قداس الميلاد\" في بغداد (صور)",
-   "link": "https://shafaq.com/ar/%D9%85%D8%AC%D8%AA%D9%80%D9%85%D8%B9/%D9%82%D8%AF%D8%A7%D8%B3-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D8%B5%D9%88%D8%B1",
-   "ts": 1798140554
-  },
-  {
-   "source": "السومرية",
-   "title": "الإعلام الأمني: انفجار في عجلتين ضمن اللواء 72 بالحشد والاسباب مجهولة",
-   "link": "https://www.alsumaria.tv/news/localnews/584667/%d8%a7%d9%84%d8%a5%d8%b9%d9%84%d8%a7%d9%85-%d8%a7%d9%84%d8%a3%d9%85%d9%86%d9%8a-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%81%d9%8a-%d8%b9%d8%ac%d9%84%d8%aa%d9%8a%d9%86-%d8%b6%d9%85%d9%86-%d8%a7%d9%84%d9%84%d9%88%d8%a7%d8%a1-72-%d8%a8%d8%a7%d9%84?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798140521
-  },
-  {
    "source": "المدى",
    "title": "قصف جوي يوقع قتلى وجرحى في منطقة الجرف",
    "link": "https://almadapaper.net/466482/",
    "ts": 1798139455
   },
   {
-   "source": "السومرية",
-   "title": "تناول الشوكولاتة يومياً.. 6 تأثيرات صحية بينها فوائد للقلب والدماغ",
-   "link": "https://www.alsumaria.tv/news/miscellaneous/584666/%d8%aa%d9%86%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%b4%d9%88%d9%83%d9%88%d9%84%d8%a7%d8%aa%d8%a9-%d9%8a%d9%88%d9%85%d9%8a%d8%a7%d9%8b-6-%d8%aa%d8%a3%d8%ab%d9%8a%d8%b1%d8%a7%d8%aa-%d8%b5%d8%ad%d9%8a%d8%a9-%d8%a8%d9%8a%d9%86%d9%87%d8%a7-%d9%81%d9%88%d8%a7?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798139411
-  },
-  {
-   "source": "شفق نيوز",
-   "title": "بعد ساعات من انطلاق \"قبضة العدالة\".. ثأر عشائري يودي بحياة شخص في ميسان",
-   "link": "https://shafaq.com/ar/%D8%A3%D9%85%D9%80%D9%86/%D8%A8%D8%B9%D8%AF-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D9%82%D8%A8%D8%B6%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D8%A7%D9%84%D8%A9-%D8%AB-%D8%B1-%D8%B9%D8%B4%D8%A7-%D8%B1%D9%8A-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D8%B4%D8%AE%D8%B5-%D9%81%D9%8A-%D9%85%D9%8A%D8%B3%D8%A7%D9%86",
-   "ts": 1798139062
-  },
-  {
    "source": "المدى",
    "title": "الصحافة في 2026.. ثقة تتراجع وذكاء اصطناعي يعيد رسم المشهد الإعلامي",
    "link": "https://almadapaper.net/466479/",
    "ts": 1798138957
-  },
-  {
-   "source": "شفق نيوز",
-   "title": "إقليم كوردستان يعطل الدوام لمدة أسبوع بمناسبة رأس السنة",
-   "link": "https://shafaq.com/ar/%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D9%80%D9%80%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D8%AA/%D9%82%D9%84%D9%8A%D9%85-%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D9%8A%D8%B9%D8%B7%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D9%85-%D9%84%D9%85%D8%AF%D8%A9-%D8%B3%D8%A8%D9%88%D8%B9-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%B1-%D8%B3-%D8%A7%D9%84%D8%B3%D9%86%D8%A9",
-   "ts": 1798138743
-  },
-  {
-   "source": "السومرية",
-   "title": "انفجار الجرف.. اصابة 8 عناصر من الحشد كحصيلة اولية",
-   "link": "https://www.alsumaria.tv/news/localnews/584665/%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d8%a7%d9%84%d8%ac%d8%b1%d9%81-%d8%a7%d8%b5%d8%a7%d8%a8%d8%a9-8-%d8%b9%d9%86%d8%a7%d8%b5%d8%b1-%d9%85%d9%86-%d8%a7%d9%84%d8%ad%d8%b4%d8%af-%d9%83%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%a7%d9%88%d9%84%d9%8a%d8%a9?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798138033
-  },
-  {
-   "source": "السومرية",
-   "title": "تفاصيل انفجار جرف النصر.. اشتعال النيران بعجلتين",
-   "link": "https://www.alsumaria.tv/news/localnews/584664/%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d8%ac%d8%b1%d9%81-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d8%a7%d8%b4%d8%aa%d8%b9%d8%a7%d9%84-%d8%a7%d9%84%d9%86%d9%8a%d8%b1%d8%a7%d9%86-%d8%a8%d8%b9%d8%ac%d9%84%d8%aa%d9%8a%d9%86?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798137220
-  },
-  {
-   "source": "شفق نيوز",
-   "title": "دهن كرمانشاه الحيواني.. إنتاج واعد تعترضه عقبات التصدير",
-   "link": "https://shafaq.com/ar/%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D8%AA/%D8%AF%D9%87%D9%86-%D9%83%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A-%D9%86%D8%AA%D8%A7%D8%AC-%D9%88%D8%A7%D8%B9%D8%AF-%D8%AA%D8%B9%D8%AA%D8%B1%D8%B6%D9%87-%D8%B9%D9%82%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B5%D8%AF%D9%8A%D8%B1",
-   "ts": 1798137161
-  },
-  {
-   "source": "السومرية",
-   "title": "انفجار لم تعرف طبيعته في جرف النصر",
-   "link": "https://www.alsumaria.tv/news/localnews/584663/%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%d9%84%d9%85-%d8%aa%d8%b9%d8%b1%d9%81-%d8%b7%d8%a8%d9%8a%d8%b9%d8%aa%d9%87-%d9%81%d9%8a-%d8%ac%d8%b1%d9%81-%d8%a7%d9%84%d9%86%d8%b5%d8%b1?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798136273
   },
   {
    "source": "المدى",
