@@ -1,5 +1,5 @@
 {
- "updated": 1798666406,
+ "updated": 1798682246,
  "sources": [
   "شفق نيوز",
   "السومرية",
@@ -8,15 +8,81 @@
  "items": [
   {
    "source": "السومرية",
+   "title": "شرطة النجف تعلن ضبط 15 مخالفاً أجنبياً",
+   "link": "https://www.alsumaria.tv/news/localnews/585153/%d8%b4%d8%b1%d8%b7%d8%a9-%d8%a7%d9%84%d9%86%d8%ac%d9%81-%d8%aa%d8%b9%d9%84%d9%86-%d8%b6%d8%a8%d8%b7-15-%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%a7%d9%8b-%d8%a3%d8%ac%d9%86%d8%a8%d9%8a%d8%a7%d9%8b?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
+   "ts": 1798668600
+  },
+  {
+   "source": "المدى",
+   "title": "2026 تغلق بطريقة درامية: الكتائب تندمج بالحشد.. فمن يدفع فاتورة تهريب النفط وإحراقه وضرب الخليج؟!",
+   "link": "https://almadapaper.net/467286/",
+   "ts": 1798665863
+  },
+  {
+   "source": "المدى",
+   "title": "متعاقدو الـ5160 في الأنبار.. عامان من الانتظار واتهامات بتعطيل التعيينات بفعل التجاذبات السياسية",
+   "link": "https://almadapaper.net/467282/",
+   "ts": 1798665813
+  },
+  {
+   "source": "المدى",
+   "title": "حروب وتطورات سياسية مهمة وكوارث طبيعية واحداث بارزة اخرى رسمت معالم سنة 2026",
+   "link": "https://almadapaper.net/467280/",
+   "ts": 1798665687
+  },
+  {
+   "source": "المدى",
+   "title": "ذي قار تنفذ أكثر من 100 نشاط لمكافحة التطرف.. 25 ورشة داخل السجون",
+   "link": "https://almadapaper.net/467276/",
+   "ts": 1798665636
+  },
+  {
+   "source": "المدى",
+   "title": "تقرير حقوقي يكشف اكتظاظ السجون العراقية وتدهور أوضاع النزلاء خلال 2026",
+   "link": "https://almadapaper.net/467274/",
+   "ts": 1798665380
+  },
+  {
+   "source": "المدى",
+   "title": "النعمان يتوقع إنهاء ملف حصر سلاح الفصائل قبل حزيران 2027",
+   "link": "https://almadapaper.net/467272/",
+   "ts": 1798665322
+  },
+  {
+   "source": "المدى",
+   "title": "الفرات يفيض والأنبار تدعو لإخلاء المنازل المتجاوزة على النهر فوراً",
+   "link": "https://almadapaper.net/467270/",
+   "ts": 1798665280
+  },
+  {
+   "source": "المدى",
+   "title": "جمعية الدفاع عن حرية الصحافة تتضامن مع «المدى» وتحذر من تصاعد التهديدات ضد صحفييها",
+   "link": "https://almadapaper.net/467268/",
+   "ts": 1798665240
+  },
+  {
+   "source": "السومرية",
    "title": "ترامب يدرس استئناف عمليات قتالية ضد إيران خلال أيام",
    "link": "https://www.alsumaria.tv/news/international/585152/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%8a%d8%af%d8%b1%d8%b3-%d8%a7%d8%b3%d8%aa%d8%a6%d9%86%d8%a7%d9%81-%d8%b9%d9%85%d9%84%d9%8a%d8%a7%d8%aa-%d9%82%d8%aa%d8%a7%d9%84%d9%8a%d8%a9-%d8%b6%d8%af-%d8%a5%d9%8a%d8%b1%d8%a7%d9%86-%d8%ae%d9%84%d8%a7%d9%84-%d8%a3%d9%8a%d8%a7?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
    "ts": 1798665238
+  },
+  {
+   "source": "المدى",
+   "title": "عامٌ يغادرنا وعامٌ نستقبله بالآمال.",
+   "link": "https://almadapaper.net/467261/",
+   "ts": 1798665204
   },
   {
    "source": "السومرية",
    "title": "روسيا تعلن بدء سريان هدنة رأس السنة مع أوكرانيا",
    "link": "https://www.alsumaria.tv/news/international/585151/%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%86-%d8%a8%d8%af%d8%a1-%d8%b3%d8%b1%d9%8a%d8%a7%d9%86-%d9%87%d8%af%d9%86%d8%a9-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%b3%d9%86%d8%a9-%d9%85%d8%b9-%d8%a3%d9%88%d9%83%d8%b1%d8%a7%d9%86%d9%8a%d8%a7?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
    "ts": 1798664977
+  },
+  {
+   "source": "المدى",
+   "title": "فيلم للروائي علي بدر يحصد جائزة في مهرجان دولي بالمغرب",
+   "link": "https://almadapaper.net/467257/",
+   "ts": 1798664820
   },
   {
    "source": "شفق نيوز",
@@ -127,12 +193,6 @@
    "ts": 1798658843
   },
   {
-   "source": "المدى",
-   "title": "أبل تتجه لفحص روابط «آي كلاود» العامة.. ومخاوف بشأن خصوصية المستخدمين!",
-   "link": "https://almadapaper.net/467198/",
-   "ts": 1798658566
-  },
-  {
    "source": "السومرية",
    "title": "اعتقال متهم بـ\"الإرهاب\" غربي بغداد",
    "link": "https://www.alsumaria.tv/news/security/585144/%d8%a7%d8%b9%d8%aa%d9%82%d8%a7%d9%84-%d9%85%d8%aa%d9%87%d9%85-%d8%a8%d9%80quot%d8%a7%d9%84%d8%a5%d8%b1%d9%87%d8%a7%d8%a8quot-%d8%ba%d8%b1%d8%a8%d9%8a-%d8%a8%d8%ba%d8%af%d8%a7%d8%af?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
@@ -145,70 +205,10 @@
    "ts": 1798657680
   },
   {
-   "source": "المدى",
-   "title": "الزوراء يرفض طلباً تركياً لاستعادة حسن عبد الكريم ويتمسك ببقائه",
-   "link": "https://almadapaper.net/467195/",
-   "ts": 1798656207
-  },
-  {
    "source": "السومرية",
    "title": "العزم يؤكد \"الأهمية الاستراتيجية\" للتفاهمات الأخيرة بما يحفظ سيادة العراق",
    "link": "https://www.alsumaria.tv/news/politics/585142/%d8%a7%d9%84%d8%b9%d8%b2%d9%85-%d9%8a%d8%a4%d9%83%d8%af-quot%d8%a7%d9%84%d8%a3%d9%87%d9%85%d9%8a%d8%a9-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d8%b1%d8%a7%d8%aa%d9%8a%d8%ac%d9%8a%d8%a9quot-%d9%84%d9%84%d8%aa%d9%81%d8%a7%d9%87?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
    "ts": 1798655599
-  },
-  {
-   "source": "السومرية",
-   "title": "مصدر مطلع: المياحي تم شموله بالعفو ومكفل على قضية أخرى في انتظار نتائج التحقيق",
-   "link": "https://www.alsumaria.tv/news/localnews/585141/%d9%85%d8%b5%d8%af%d8%b1-%d9%85%d8%b7%d9%84%d8%b9-%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d8%ad%d9%8a-%d8%aa%d9%85-%d8%b4%d9%85%d9%88%d9%84%d9%87-%d8%a8%d8%a7%d9%84%d8%b9%d9%81%d9%88-%d9%88%d9%85%d9%83%d9%81%d9%84-%d8%b9%d9%84%d9%89-%d9%82%d8%b6%d9%8a%d8%a9?src=rss&utm_source=thewall360&utm_medium=rss-articles&utm_campaign=rss&utm_term=Rss",
-   "ts": 1798654970
-  },
-  {
-   "source": "المدى",
-   "title": "واشنطن بوست تكشف خفايا الحرب على إيران.. العراق ضمن دائرة الخسائر والتصعيد",
-   "link": "https://almadapaper.net/467191/",
-   "ts": 1798654006
-  },
-  {
-   "source": "المدى",
-   "title": "من فنزويلا إلى كوبا.. قراءة في استراتيجية ترامب لإعادة تشكيل نصف الكرة الغربي!",
-   "link": "https://almadapaper.net/467188/",
-   "ts": 1798651178
-  },
-  {
-   "source": "المدى",
-   "title": "القبض على ثلاثة مديرين عامين سابقين لنفط الشمال في قضية هدر أكثر من تريليون دينار",
-   "link": "https://almadapaper.net/467186/",
-   "ts": 1798648947
-  },
-  {
-   "source": "المدى",
-   "title": "واشنطن تكشف حصيلة عملية «المنبوذ الاقتصادي» ضد إيران.. والعراق ضمن دائرة الاستهداف المالي",
-   "link": "https://almadapaper.net/467183/",
-   "ts": 1798646461
-  },
-  {
-   "source": "المدى",
-   "title": "أسود الرافدين يختتمون 2026 في المركز الـ62 عالمياً والسادس عربياً",
-   "link": "https://almadapaper.net/467180/",
-   "ts": 1798644692
-  },
-  {
-   "source": "المدى",
-   "title": "بعد قرن من التهميش.. كاكائيو العراق يستقبلون 2027 بمطالب الاعتراف واستعادة الحقوق",
-   "link": "https://almadapaper.net/467177/",
-   "ts": 1798642160
-  },
-  {
-   "source": "المدى",
-   "title": "كردستان تستضيف أكثر من 843 ألف نازح ولاجئ وتكشف عن جهود إدماجهم في الخدمات العامة",
-   "link": "https://almadapaper.net/467174/",
-   "ts": 1798639203
-  },
-  {
-   "source": "المدى",
-   "title": "البيئة تعلن تطهير 60% من المناطق الملوثة بالألغام وتتجه لطلب تمديد المهلة الدولية",
-   "link": "https://almadapaper.net/467170/",
-   "ts": 1798637667
   }
  ]
 }
